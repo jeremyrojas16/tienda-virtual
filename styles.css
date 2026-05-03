@@ -1,0 +1,267 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+
+header{
+    background-color: black;
+    color: white;
+    position: relative;
+}
+
+header .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+}
+
+header img {
+    height: 40px;
+    cursor: pointer;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.menu {
+    display: none;
+    
+}
+
+.cerrar {
+    text-align: right;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.menu-icon{
+    font-size: 24px;
+    cursor: pointer;
+}
+
+button{
+    font-size: 1em;
+    font-weight: bold;
+    padding: 13px 40px
+}
+
+.button1 {
+    border-radius: 10px;
+    border: 0,1px ;
+    background-color: rgb(249, 252, 255);
+    cursor: pointer;
+    margin-top: 600px;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+button:hover{
+    background-color: rgb(250, 247, 247);
+}
+
+#hero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    background-image:url("imagenes/banner.jpg");
+    background-size: cover;
+    background-position: center center;
+}
+
+#drops{
+    background-color: black;
+    padding-top: 5PX;
+}
+
+h1{
+    color: white;
+    margin-left: 0px;
+    text-align: center;
+}
+
+.item img{
+    width: 250px;
+    object-fit: cover;
+    height: 250px;
+}
+
+.carrusel {
+    display:flex;
+    padding: 70px 0;
+    margin-top: 50px;
+    gap: 10px;
+    overflow-x: scroll;
+    width: 100%;
+    scroll-snap-type: x mandatory;
+}
+
+h2,h3,h4{
+    color: white;
+    font-family: sans-serif solid;
+    font-weight: bold;
+}
+
+#categorias{
+    background-color: black;
+    padding-top: 5px;
+}
+
+.grid-categorias{
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.categoria img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+#quienes-somos{
+    background-color: black;
+    padding: 100px;
+    color: white;
+}
+
+#apoyo{
+    background-color: black;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.comunidad{
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin: 0px;
+    margin-bottom: 10px;
+}
+
+#apoyo h1{
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+#apoyo h2{
+    font-size: 22px;
+    margin: 10px 0 20px;
+}
+
+input{
+    margin-right: 7px;
+    width:250px;
+}
+
+.button2{
+    padding: 5px 50px;
+}
+
+/* DESKTOP */
+
+@media (min-width: 768px) {
+
+    header img {
+        position: static;
+        transform: none;
+    }
+
+    .menu {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .menu a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .buscar{
+        display: none;
+    }
+
+    .ingresar{
+        display: none;
+    }
+
+    .menu-icon {
+        display: none;
+    }
+
+    .cerrar {
+        display: none;
+    }
+
+    .icono {
+        font-size: 18px;
+        cursor: pointer;
+    }
+}
+
+@media (min-width: 768px) {
+
+    .carrusel {
+        display: flex;
+        overflow-x: auto;
+        gap: 15px;
+        scroll-snap-type: x mandatory;
+    }
+
+    .item {
+        min-width: 500px;
+    }
+
+    .item img {
+        height: 350px;
+    }
+}
+
+@media (min-width: 768px) {
+
+    .categoria img{
+        width: 50%;
+        height: 200px;
+        display: block;
+    }
+
+    .grid-categorias{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        "item1 item2"
+        "item3 item3";
+        gap: 5px;
+    }
+}
+
+@media (min-width: 768px) {
+
+    #quienes-somos{
+        padding: 80px 20px;
+    }
+
+    #quienes-somos h2{
+        text-align: center;
+        font-size: 2em;
+    }
+
+    #quienes-somos p {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    #apoyo{
+        padding: 90px;
+    }
+
+    #apoyo h1{
+        font-size: 2em ;
+    }
+}
